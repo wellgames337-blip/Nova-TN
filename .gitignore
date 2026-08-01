@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.log
+
+.supabase/
+supabase/.temp/
+
+node.msi
+login_output.txt
+login_url.txt
+
+.DS_Store
+Thumbs.db

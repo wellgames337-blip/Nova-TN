@@ -1,0 +1,7 @@
+[functions.services]
+verify_jwt = false
+runtime = "deno-1.38"
+
+[functions.lostfound]
+verify_jwt = false
+runtime = "deno-1.38"

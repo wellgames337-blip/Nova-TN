@@ -1,0 +1,2 @@
+[functions.services]
+verify_jwt = false
