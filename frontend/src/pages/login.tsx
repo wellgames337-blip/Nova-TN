@@ -1,8 +1,8 @@
 // pages/login.tsx
 import { useState } from 'react';
-import { useSupabase } from '../src/context/SupabaseContext';
-import { Input } from '../src/components/Input';
-import { Button } from '../src/components/Button';
+import { useSupabase } from '../context/SupabaseContext';
+import { Input } from '../components/Input';
+import { Button } from '../components/Button';
 import { useTranslation } from 'react-i18next';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
