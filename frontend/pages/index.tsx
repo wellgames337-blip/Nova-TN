@@ -9,7 +9,7 @@ import { NavBar } from '../src/components/NavBar';
 const features = [
   { icon: '🛠️', title: 'Services', desc: 'Find skilled professionals or offer your own services to the community.', href: '/services', color: '#3A7BF1' },
   { icon: '💬', title: 'Community Posts', desc: 'Share news, ask questions, and connect with Tunisians near you.', href: '/community', color: '#7C5CBF' },
-  { icon: '🔍', title: 'Lost & Found', desc: 'Report lost items or help others reunite with what they've found.', href: '/lost-found', color: '#FF9F40' },
+  { icon: '🔍', title: 'Lost & Found', desc: "Report lost items or help others reunite with what they've found.", href: '/lost-found', color: '#FF9F40' },
   { icon: '🏪', title: 'Marketplace', desc: 'Buy and sell goods within the trusted NOVA TN community.', href: '/dashboard', color: '#28C76F' },
 ];
 
