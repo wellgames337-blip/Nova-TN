@@ -51,7 +51,7 @@ const upcomingLabels: Record<string, string> = {
 
 const sectionFade = {
   initial: { opacity: 0, y: 12 },
-  animate: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.4, delay: i * 0.05, ease: [0.16, 1, 0.3, 1] } }),
+  animate: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.4, delay: i * 0.05, ease: "easeOut" as const, } }),
 };
 
 const ExplorePage: NextPage = () => {

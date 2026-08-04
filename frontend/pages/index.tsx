@@ -28,7 +28,7 @@ const comingSoon = [ShoppingBag, Briefcase, HomeIcon];
 
 const fadeUp = {
   initial: { opacity: 0, y: 16 },
-  animate: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.5, delay: i * 0.06, ease: [0.16, 1, 0.3, 1] } }),
+  animate: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.5, delay: i * 0.06, ease: [0.16, 1, 0.3, 1] as const } }),
 };
 
 const Home: NextPage = () => {
@@ -134,7 +134,7 @@ const Home: NextPage = () => {
                 initial={{ opacity: 0, y: 14 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
-                transition={{ duration: 0.45, delay: i * 0.05, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ duration: 0.45, delay: i * 0.05, ease: [0.16, 1, 0.3, 1] as const }}
               >
                 <Link href={tool.href}>
                   <Card interactive glow={tool.tone === 'gold' ? 'none' : tool.tone} className="h-full">

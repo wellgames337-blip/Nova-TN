@@ -10,11 +10,19 @@ import i18n from '../i18n';
 import { BottomNav } from '../src/components/BottomNav';
 
 const pageVariants = {
-  initial: { opacity: 0, y: 10 },
-  animate: { opacity: 1, y: 0, transition: { duration: 0.28, ease: [0.16, 1, 0.3, 1] } },
-  exit: { opacity: 0, y: -6, transition: { duration: 0.16, ease: [0.16, 1, 0.3, 1] } },
+  initial: {
+    opacity: 0,
+    y: 10,
+  },
+  animate: {
+    opacity: 1,
+    y: 0,
+  },
+  exit: {
+    opacity: 0,
+    y: -10,
+  },
 };
-
 export default function MyApp({ Component, pageProps }: AppProps) {
   const router = useRouter();
   return (
