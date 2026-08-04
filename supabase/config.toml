@@ -1,0 +1,54 @@
+# supabase/config.toml
+# NOTE: replace "https://your-production-domain.tn" below with NOVA's real
+# production URL once it's live, then re-run `supabase db push` / redeploy —
+# Supabase Auth will reject redirects to any URL not listed here.
+
+[functions.services]
+verify_jwt = false
+runtime = "deno-1.38"
+
+[functions.posts]
+verify_jwt = false
+runtime = "deno-1.38"
+
+[functions.lostfound]
+verify_jwt = false
+runtime = "deno-1.38"
+
+[functions.assistant]
+# Ask Nova must work for signed-out visitors too (it's a live, front-and-center
+# feature), so the function itself is public; it reads the bearer token when
+# present but doesn't require one.
+verify_jwt = false
+runtime = "deno-1.38"
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = [
+  "http://localhost:3000",
+  "http://localhost:3000/profile",
+  "http://localhost:3000/reset-password",
+  "http://127.0.0.1:3000",
+  "http://127.0.0.1:3000/profile",
+  "http://127.0.0.1:3000/reset-password",
+  "https://your-production-domain.tn",
+  "https://your-production-domain.tn/profile",
+  "https://your-production-domain.tn/reset-password",
+]
+
+# Both flows the frontend uses (SupabaseContext.tsx):
+#   auth.signInWithPassword / auth.signUp  — no redirect involved
+#   auth.signInWithOtp (magic link)        — needs emailRedirectTo, see below
+#   auth.signInWithOAuth (Google)          — needs redirectTo, see below
+# Both are set dynamically from window.location.origin in the frontend, but
+# Supabase will only honor them if the exact URL is present in the list above.
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[auth.external.google]
+enabled = false
+# client_id / secret are configured in the Supabase dashboard (Auth > Providers),
+# not here — this file only controls redirect behavior.

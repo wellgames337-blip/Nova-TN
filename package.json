@@ -1,0 +1,24 @@
+{
+  "name": "nova-tn",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm --workspace frontend run dev",
+    "build": "npm --workspace frontend run build",
+    "start": "npm --workspace frontend run start",
+    "db:push": "supabase db push",
+    "functions:deploy": "supabase functions deploy assistant && supabase functions deploy posts && supabase functions deploy lostfound && supabase functions deploy services",
+    "functions:deploy:assistant": "supabase functions deploy assistant",
+    "functions:deploy:posts": "supabase functions deploy posts",
+    "functions:deploy:lostfound": "supabase functions deploy lostfound",
+    "functions:deploy:services": "supabase functions deploy services"
+  },
+  "devDependencies": {
+    "@supabase/functions-js": "^2.111.0",
+    "@supabase/supabase-js": "^2.111.0",
+    "supabase": "^2.111.0"
+  }
+}
